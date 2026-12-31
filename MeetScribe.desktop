@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=MeetScribe
+Comment=Запис і підсумки зустрічей
+Exec=meetscribe
+Icon=meetscribe
+Terminal=false
+Categories=AudioVideo;Audio;
